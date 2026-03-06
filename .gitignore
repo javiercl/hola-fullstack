@@ -1,0 +1,8 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+lambda/tasks-api/node_modules/
+lambda/tasks-api.zip
+*.log
+.env
